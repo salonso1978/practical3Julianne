@@ -12,6 +12,8 @@
 # Start by ignoring everything, and below we are explicitly saying
 # what to not ignore
 *
+# Include all .xlsx files located in the documentation folder
+!documentation/*.xlsx
 
 #######################
 #Include all .xlsx files located in the documentation folder
